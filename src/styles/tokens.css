@@ -1,0 +1,11 @@
+:root {
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --ink: #0f172a;
+  --ink-muted: #64748b;
+  --brand: #0f766e;
+  --brand-strong: #115e59;
+  --accent: #f59e0b;
+  --danger: #dc2626;
+  --border: #e2e8f0;
+}
