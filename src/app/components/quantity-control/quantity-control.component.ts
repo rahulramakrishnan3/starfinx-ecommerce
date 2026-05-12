@@ -4,31 +4,8 @@ import { clampQuantity } from '../../utils/pricing';
 @Component({
   selector: 'app-quantity-control',
   standalone: true,
-  template: `
-    <div class="inline-grid grid-cols-[2.5rem_3rem_2.5rem] overflow-hidden rounded-lg border border-slate-200 bg-white">
-      <button
-        type="button"
-        class="grid h-10 place-items-center text-lg font-semibold text-slate-700 hover:bg-slate-100 disabled:text-slate-300"
-        aria-label="Decrease quantity"
-        [disabled]="quantity <= 1"
-        (click)="decrease()"
-      >
-        -
-      </button>
-      <span class="grid h-10 place-items-center border-x border-slate-200 text-sm font-semibold text-slate-950">
-        {{ quantity }}
-      </span>
-      <button
-        type="button"
-        class="grid h-10 place-items-center text-lg font-semibold text-slate-700 hover:bg-slate-100 disabled:text-slate-300"
-        aria-label="Increase quantity"
-        [disabled]="quantity >= max"
-        (click)="increase()"
-      >
-        +
-      </button>
-    </div>
-  `,
+  templateUrl: './quantity-control.component.html',
+  styleUrl: './quantity-control.component.css',
 })
 export class QuantityControlComponent implements OnChanges {
   @Input() quantity = 1;
