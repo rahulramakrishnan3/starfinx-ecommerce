@@ -25,7 +25,7 @@ export function matchFieldsValidator(source: string, target: string): ValidatorF
 export function couponCodeValidator(): ValidatorFn {
   return (control: AbstractControl<string>): ValidationErrors | null => {
     const value = (control.value ?? '').trim();
-    return /^[A-Z0-9-]{4,20}$/.test(value) ? null : { couponFormat: true };
+    return /^[a-zA-Z0-9-]{4,20}$/.test(value) ? null : { couponFormat: true };
   };
 }
 
